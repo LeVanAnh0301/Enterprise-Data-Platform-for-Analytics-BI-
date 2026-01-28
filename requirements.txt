@@ -6,4 +6,5 @@ pandas
 python-dotenv
 requests
 pydantic
+pydantic-settings
 alembic
